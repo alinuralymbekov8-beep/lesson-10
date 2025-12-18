@@ -1,0 +1,70 @@
+.container{
+    margin: 0 auto;
+    width: 1000px;
+    height: 800px;
+    border: 4px solid black;
+    position: relative;
+}
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    position: absolute;
+    top: 0;
+    left: 0;
+    animation: Sanjar 1s infinite;
+}
+
+@keyframes Sanjar {
+    0%{
+        top: 0;
+        left: 0;
+    }
+    25%{
+        top: 0;
+        left: 900px;
+    }
+    50%{
+        top: 700px;
+        left: 900px;
+    }
+    75%{
+        top: 700px;
+        right: 0px;
+    }
+    100%{
+        top: 0px;
+        left: 0px;
+    }
+}
+
+.item{
+    width: 200px;
+    height: 200px;
+    background-color: gray;
+    border: 3px solid red;
+    margin-top: 15px;
+}
+.a:hover{
+    background-color: green;
+    transform: translateX(100px);
+    transition: 2s;
+}
+.b:hover{
+    background-color: red;
+    transform: rotate(350deg)
+    transition: 3s;
+}
+.c:hover{
+    transform: rotateY(360deg);
+    transition: 3s;
+}
+.d:hover{
+    transform: scale(1.5);
+    transition: 2s;
+}
+.f:hover{
+    transform: scaleX(1,5);
+    transition: 2s;
+}
+  
